@@ -1,0 +1,16 @@
+Sample Student Records
+
+-----------------------------------------
+Student ID : 101
+Name       : Nitheesh
+Age        : 21
+Grade      : 91
+Contact    : 1234567890
+-----------------------------------------
+
+Student ID : 102
+Name       : Nitheesh Kumar
+Age        : 22
+Grade      : 99
+Contact    : 1234567889
+-----------------------------------------
